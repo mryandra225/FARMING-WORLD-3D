@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Farming World 3D</string>
+
+    <!-- Menu / Judul -->
+    <string name="menu_title">Farming World 3D</string>
+    <string name="menu_subtitle">Simulasi Pertanian Isometrik Offline</string>
+    <string name="action_enter_world">Masuk ke Dunia</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_reset_camera">Reset Kamera</string>
+    <string name="action_zoom_in">Perbesar</string>
+    <string name="action_zoom_out">Perkecil</string>
+    <string name="action_deselect">Batal Pilih</string>
+
+    <!-- Status HUD -->
+    <string name="hud_world_badge">Dunia 3D Isometrik</string>
+    <string name="hud_gesture_hint">Geser 1 jari • Cubit zoom • Ketuk objek</string>
+    <string name="hud_loading_world">Memuat dunia 3D…</string>
+    <string name="hud_camera_zoom_fmt">Zoom %.1f×</string>
+    <string name="hud_object_source_glb">Model GLB</string>
+    <string name="hud_object_source_fallback">Placeholder 3D</string>
+    <string name="hud_object_selected">Objek Terpilih</string>
+    <string name="hud_coord_fmt">Grid (%1$d, %2$d)</string>
+    <string name="hud_world_pos_fmt">Dunia (%.1f, %.1f, %.1f)</string>
+    <string name="hud_category_label">Kategori</string>
+    <string name="hud_asset_label">Sumber Aset</string>
+    <string name="hud_position_label">Koordinat</string>
+    <string name="hud_footprint_label">Ukuran Tapak</string>
+    <string name="hud_footprint_fmt">%1$d × %2$d petak</string>
+    <string name="hud_offline_badge">Offline</string>
+    <string name="hud_no_render_fallback_title">Mode Render 3D Belum Tersedia</string>
+    <string name="hud_no_render_fallback_desc">Perangkat gagal menginisialisasi konteks grafis Filament.</string>
+
+    <!-- Kategori Objek -->
+    <string name="category_building">Bangunan</string>
+    <string name="category_farmland">Lahan Pertanian</string>
+    <string name="category_road">Jalan Tanah</string>
+    <string name="category_nature">Alam</string>
+    <string name="category_structure">Struktur</string>
+    <string name="category_water">Perairan</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_title">Pengaturan Grafis &amp; Kontrol</string>
+    <string name="settings_quality">Kualitas Grafis</string>
+    <string name="settings_quality_low">Hemat</string>
+    <string name="settings_quality_balanced">Seimbang</string>
+    <string name="settings_quality_high">Tinggi</string>
+    <string name="settings_quality_hint">Mengatur resolusi bayangan dan anti-aliasing untuk performa optimal.</string>
+    <string name="settings_fps">Batas Frame Rate</string>
+    <string name="settings_fps_30">30 FPS</string>
+    <string name="settings_fps_60">60 FPS</string>
+    <string name="settings_shadows">Bayangan Objek</string>
+    <string name="settings_shadows_desc">Menampilkan bayangan matahari di atas tanah</string>
+    <string name="settings_pan_sensitivity">Sensitivitas Geser Kamera</string>
+    <string name="settings_grid_debug">Tampilkan Koordinat Grid</string>
+    <string name="settings_grid_debug_desc">Menampilkan info grid dan nama aset saat objek dipilih</string>
+    <string name="settings_saved_offline">Tersimpan otomatis secara offline di perangkat.</string>
+</resources>
+
