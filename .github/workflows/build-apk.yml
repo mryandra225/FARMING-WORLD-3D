@@ -16,6 +16,7 @@ jobs:
           java-version: '21'
       - name: Install Android SDK
         run: |
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
           yes | sdkmanager --licenses || true
           sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
       - name: Build debug APK
