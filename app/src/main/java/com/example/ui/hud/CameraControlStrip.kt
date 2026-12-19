@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
@@ -39,7 +40,7 @@ fun CameraControlStrip(
         shape = RoundedCornerShape(16.dp),
         color = ParchmentCard.copy(alpha = 0.94f),
         shadowElevation = 3.dp,
-        modifier = modifier
+        modifier = modifier.width(56.dp)
     ) {
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -75,7 +76,7 @@ fun CameraControlStrip(
             }
             HorizontalDivider(
                 color = DividerWarm,
-                modifier = Modifier.padding(horizontal = 8.dp)
+                modifier = Modifier.width(32.dp)
             )
             IconButton(
                 onClick = onResetCamera,
